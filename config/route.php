@@ -13,3 +13,6 @@
  */
 
 use Webman\Route;
+use app\controller\HealthUpController;
+
+Route::get('/up', [HealthUpController::class, 'index']);
